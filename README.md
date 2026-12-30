@@ -18,7 +18,7 @@ Use both master documents together for all TrustID product, UX, architecture, an
 
 The master specification defines **what TrustID must be**. The master context prompt defines **how TrustID should be designed and implemented**.
 
-## Architecture
+## Architecture of TRUST ID
 
 ```text
 apps/web (Next.js + React + TypeScript)
